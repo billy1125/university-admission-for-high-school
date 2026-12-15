@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>小安的 OPQ 輔導歷程</title>
-<meta name="claude:search" content="互動式示範頁：一位虛構高中生從高一到高三，分五次和 AI 對話，逐步把課程學習成果、自主學習與多元表現整理成學習歷程自述的 O、P、Q 大綱。可以切換每次對話、一則一則看訊息、查看素材怎麼累積，點選大綱看它來自哪些素材。版面像聊天介面加上時間軸與素材櫃。">
+<meta name="claude:search" content="互動式示範頁：一位虛構高中生從高一到高三，分五次和 AI 對話，逐步把課程學習成果、自主學習與多元表現整理成學習歷程自述的 O、P、Q 大綱。可以切換每次對話、一則一則看訊息、查看素材怎麼累積，點選大綱看它來自哪些素材，並提供從大綱寫成段落的句型骨架與示範段落。版面像聊天介面加上時間軸與素材櫃。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -129,10 +129,61 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:
 <h2>最後拿到的是大綱，不是文章</h2>
 <p class="lead">第五次對話結束時，AI 把小安的回答整理成三段大綱，並標出還要補的地方。點一段大綱，可以看到它來自哪些素材，素材櫃也會一起標出。</p>
 <div class="opq" id="opq"></div>
-<p class="end">答得出來的才是你的；<b>答不出來的，就是下一步要補的。</b>自述由小安自己寫。</p>
+<p class="end">答得出來的才是你的；<b>答不出來的，就是下一步要補的。</b>大綱之後，自述由小安自己寫，寫法見下一段。</p>
 </div>
 </section>
 
+
+<style>
+.write{padding:40px 0 8px}
+.write h2{font-size:clamp(26px,3.5vw,36px)}
+.write .lead{margin:8px 0 22px;max-width:70ch;color:var(--muted)}
+.beats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-bottom:28px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+.beats div{padding:16px 18px;border-left:1px solid var(--line)}
+.beats div:first-child{border-left:0}
+.beats b{display:block;color:var(--accent);font-size:14px}
+.beats h3{font-size:20px;margin:2px 0 6px}
+.beats p{margin:0;font-size:15px}
+@media(max-width:700px){.beats{grid-template-columns:minmax(0,1fr)}.beats div{border-left:0;border-top:1px solid var(--line)}.beats div:first-child{border-top:0}}
+.wtabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.wtab{min-height:44px;padding:6px 18px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:700}
+.wtab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.wpanel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px}
+@media(max-width:860px){.wpanel{grid-template-columns:minmax(0,1fr)}}
+.frame,.sample{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.frame h3,.sample h3{font-size:18px;margin-bottom:10px}
+.frame ol{margin:0;padding-left:1.4em;display:grid;gap:10px}
+.frame .role{display:block;font-size:13px;font-weight:700;color:var(--pine)}
+.blank{display:inline-block;min-width:3.5em;border-bottom:2px solid var(--warm);margin:0 2px}
+.sample p{margin:0}
+.sample .mark{color:var(--accent);font-weight:700}
+.sample small{display:block;margin-top:10px;font-size:13px;color:var(--muted)}
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px;margin:28px 0 0;padding:0;list-style:none}
+@media(max-width:700px){.rules{grid-template-columns:minmax(0,1fr)}}
+.rules li{padding-left:16px;border-left:3px solid var(--ink)}
+.rules b{color:var(--ink)}
+</style>
+<section class="write">
+<div class="wrap">
+<h2>從大綱到文章：自己下筆</h2>
+<p class="lead">大綱只告訴你要寫什麼，句子要自己寫。每一段可以照「結論、事證、連結」三步來寫，再依 O、P、Q 套用不同的句型。</p>
+<div class="beats">
+<div><b>第一句</b><h3>先寫結論</h3><p>這一段要讓教授知道的一件事，直接寫出來。</p></div>
+<div><b>中間</b><h3>放事證</h3><p>做了什麼、用了什麼方法、遇到什麼困難，盡量有數字或具體成果。</p></div>
+<div><b>最後一句</b><h3>連起來</h3><p>這件事讓你學到什麼，或和想讀的科系有什麼關係。</p></div>
+</div>
+<div class="wtabs" role="tablist" id="wtabs"></div>
+<div class="wpanel" id="wpanel"></div>
+<ul class="rules">
+<li><b>一段一個重點。</b>O、P、Q 各寫一到兩段，不要把所有經驗塞進同一段。</li>
+<li><b>用動作和數字取代形容詞。</b>不寫「我非常努力」，寫「我練了 12 週，中斷後改成每次寫一題」。</li>
+<li><b>待補和需查證先處理。</b>補完數字、查完課名再寫，不要用漂亮的句子蓋過去。</li>
+<li><b>寫完唸一遍。</b>聽起來不像你會說的話，就改回自己的說法。</li>
+<li><b>篇幅和格式照校系規定。</b>字數、頁數、要不要分開上傳，以報考校系的簡章和準備指引為準。</li>
+<li><b>寫完再請 AI 檢查。</b>可以請它建議段落順序、標出錯字或說不清楚的地方，改不改由你決定。</li>
+</ul>
+</div>
+</section>
 <style>
 .points{padding:36px 0 48px}
 .points h2{font-size:clamp(24px,3vw,32px);margin-bottom:16px}
@@ -155,7 +206,7 @@ footer{font-size:13px;color:var(--muted);padding:0 0 32px}
 </div>
 </div>
 </section>
-<footer><div class="wrap">示範依據：元智大學工業工程與管理學系 115 學年度審查資料準備指引；課程名稱與上傳規定以學校公告為準。<br>本頁內容由作者與 ChatGPT、Claude 協作完成。© 2026 Cho-Hsun Lu (billy1125)，以 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 授權。</div></footer>
+<footer><div class="wrap">示範依據：元智大學工業工程與管理學系 115 學年度審查資料準備指引；課程名稱與上傳規定以學校公告為準。</div></footer>
 
 <script>
 {
@@ -294,6 +345,22 @@ $("opq").addEventListener("click",e=>{
   const i=+b.dataset.o;pick=pick===i?-1:i;syncPick();renderMats();
 });
 document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName))$("next").click();});
+
+const W=[
+{k:"O 反思",frame:[["結論","我發現自己<span class=blank></span>（特質或能力）。"],["事證：情境","在<span class=blank></span>（哪件事）時，我遇到<span class=blank></span>（困難）。"],["事證：做法與結果","我先<span class=blank></span>，後來改成<span class=blank></span>，結果<span class=blank></span>（數字或改變）。"],["連結","這讓我學到<span class=blank></span>。"]],
+sample:"我習慣先把混亂的問題整理出規則，再找工具處理。高一下自學 Python 時，第 5 到 7 週因為段考和迴圈一直寫錯而中斷，後來我改成每次只寫一題、寫完就記錄，才把 12 週練完。高二上用 Python 模擬園遊會排班時，最難的是把每個人能上的時段轉成程式看得懂的資料；最後採用的排法，讓缺人的時段從<span class=mark>【待補】</span>個減少到<span class=mark>【待補】</span>個。這些經驗讓我知道，遇到問題時，先找出規則比急著動手更重要。"},
+{k:"P 就讀動機",frame:[["結論","我想讀<span class=blank></span>系，是因為<span class=blank></span>。"],["事證：契機","契機是<span class=blank></span>（一個具體經驗）。"],["事證：發現","在過程中，我發現<span class=blank></span>。"],["連結","這讓我想在<span class=blank></span>系繼續學<span class=blank></span>。"]],
+sample:"我想讀工管系，是因為我寫程式的目的，一直都是為了解決排班和排隊的問題。高二上資訊科技課比較三種排序方法時，我發現方法選得好不好，會直接影響程式要跑多久。後來排園遊會班表，我就先比較不同排法，再選出沒有時段缺人的一種。這讓我確定，我在意的不是程式本身，而是怎麼安排人和時間最好，這也是我想在工管系深入學習的方向。"},
+{k:"Q 未來計畫",frame:[["結論","上大學後，我想先學<span class=blank></span>（課名要查證）。"],["事證：原因","因為我在<span class=blank></span>時遇到<span class=blank></span>，想用更好的方法解決。"],["事證：基礎","我已經<span class=blank></span>（做過的準備），接下來想<span class=blank></span>。"],["連結","將來我希望<span class=blank></span>；目前還在<span class=blank></span>。"]],
+sample:"上大學後，我希望先學正式的排程方法，例如<span class=mark>【需查證：課程名稱】</span>，讓高中做過的排班模擬，有更完整的方法和根據。我上過基礎的機器學習線上課程，知道可以用過去的資料預測需求，接下來想學怎麼把預測用在排班上。將來我希望從事營運或資料分析相關的工作，目前還在探索。"}];
+let wi=0;
+function renderW(){
+  $("wtabs").innerHTML=W.map((w,i)=>`<button class="wtab" role="tab" aria-selected="${i===wi}" data-w="${i}">${w.k}</button>`).join("");
+  const w=W[wi];
+  $("wpanel").innerHTML=`<div class="frame"><h3>${w.k}的句型骨架</h3><ol>${w.frame.map(f=>`<li><span class="role">${f[0]}</span>${f[1]}</li>`).join("")}</ol></div><div class="sample"><h3>小安的示範段落</h3><p>${w.sample}</p><small>只用大綱和對話裡的事實寫成；【待補】【需查證】保留，補完才算完成。這是示範，請用自己的經驗和說法寫。</small></div>`;
+}
+$("wtabs").addEventListener("click",e=>{const b=e.target.closest(".wtab");if(b){wi=+b.dataset.w;renderW();}});
+renderW();
 const h=/^#s([1-5])$/.exec(location.hash);
 go(h?+h[1]-1:0);
 }

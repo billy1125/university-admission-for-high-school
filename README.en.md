@@ -4,6 +4,8 @@
 
 > A guide for Taiwanese high school students preparing **university application portfolios**: start with a small, finishable **self-directed learning project**, turn it into outcomes for the **108 Curriculum learning portfolio**, and connect them to suitable **university departments**. Single HTML files, no installation, works offline.
 
+🌐 **View online (GitHub Pages)**: <https://billy1125.github.io/university-admission-for-high-school/>
+
 ![108 Curriculum](https://img.shields.io/badge/108%20Curriculum-Learning%20Portfolio-1857B6)
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-Prompt-8A2BE2)
 ![HTML](https://img.shields.io/badge/HTML-offline%20ready-2E9E4F)
@@ -19,7 +21,7 @@ All pages are written in Traditional Chinese.
 - **AI collaboration**: The guide, example plans, and web pages were created by the author in collaboration with ChatGPT and Claude.
 - **Nature of the content**: The example plans are teaching examples generated from AI prompts and then edited. They are not official admission or course-selection advice. Each school has its own rules for certifying and uploading self-directed learning work; follow your own school's rules.
 - **AI is only an aid**: AI can explain concepts, plan a schedule, and check a report's structure. Students should verify formulas and data themselves, and produce their own experiment data and reflections.
-- **No data sent, nothing saved**: The prompt generator builds text only inside your browser and sends nothing. The economics, electrical engineering, and law and politics report templates are not saved automatically. The anime culture and life science pages save your input in your browser (it is not uploaded), and the law and politics page saves only its checklist, but this is lost if browser data is cleared. Print or save as PDF before leaving the page.
+- **No data sent, nothing saved**: The prompt generator builds text only inside your browser and sends nothing. The economics, electrical engineering, and law and politics report templates are not saved automatically. The anime culture, life science, and industrial engineering pages save your input in your browser (it is not uploaded), and the law and politics page saves only its checklist, but this is lost if browser data is cleared. Print or save as PDF before leaving the page.
 
 ## ✨ Contents
 
@@ -38,8 +40,9 @@ All pages are written in Traditional Chinese.
 | Japanese School Culture through Anime | Anime culture | Uses the club activities in *K-ON!* and *Haikyu!!* to compare how anime portrays Japanese school life with the real school culture. Related to Japanese, mass communication, cultural and creative industries, and radio, TV and film departments. | [Link](plans/plan-anime-japanese-school-culture.html) |
 | How Do Plants Cope with Environmental Stress? | Life science | Uses the effect of different salt concentrations on mung bean germination and root growth to practice designing a controlled experiment and analyzing data. Related to life science, biotechnology, agronomy, and horticulture departments. | [Link](plans/plan-life-science-mung-bean-salt.html) |
 | Exploring Law and Politics through School Life | Law and politics | Should students be allowed to use phones at school? Analyzes school phone rules from the angles of student rights, school order, and democratic participation, and ends with a proposal for better rules. Related to law, political science, public administration, and public affairs departments. | [Link](plans/plan-law-politics-school-phone.html) |
+| How Can Handouts Be Assembled Faster and with Fewer Errors? | Industrial engineering and management | Compares two ways of assembling handouts, one set at a time versus in batches, and uses timed trials to calculate average time and error rate, practicing process improvement and quality management. Related to industrial engineering, industrial management, transportation and logistics, and business administration departments. | [Link](plans/plan-industrial-engineering-handout-process.html) |
 
-All five example plans include a schedule (six months for life science and for law and politics, three months for the others), likely problems, people and resources that can help, follow-up topics, suitable university departments, and a 3-page fill-in report template.
+All six example plans include a schedule (six months for life science and for law and politics, three months for the others), likely problems, people and resources that can help, follow-up topics, suitable university departments, and a 3-page fill-in report template.
 
 ### Interactive demos
 
@@ -51,7 +54,7 @@ All five example plans include a schedule (six months for life science and for l
 
 1. Download or clone this repo and open the HTML files in a browser. Nothing needs to be installed.
 2. Read the getting-started guide, fill in your own conditions in the prompt generator, and paste the prompt into the AI tool you use.
-3. Use the five example plans to see what an AI-generated plan should contain.
+3. Use the six example plans to see what an AI-generated plan should contain.
 4. After finishing your project, fill in the report template on the page, or print it and write by hand. You can also save it as PDF for your learning portfolio.
 
 External reference links need an internet connection; everything else works offline.
