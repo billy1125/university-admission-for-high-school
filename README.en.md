@@ -19,7 +19,7 @@ All pages are written in Traditional Chinese.
 - **AI collaboration**: The guide, example plans, and web pages were created by the author in collaboration with ChatGPT and Claude.
 - **Nature of the content**: The example plans are teaching examples generated from AI prompts and then edited. They are not official admission or course-selection advice. Each school has its own rules for certifying and uploading self-directed learning work; follow your own school's rules.
 - **AI is only an aid**: AI can explain concepts, plan a schedule, and check a report's structure. Students should verify formulas and data themselves, and produce their own experiment data and reflections.
-- **No data sent, nothing saved**: The prompt generator builds text only inside your browser and sends nothing. Text typed into the report templates is not saved automatically; print or save as PDF before leaving the page.
+- **No data sent, nothing saved**: The prompt generator builds text only inside your browser and sends nothing. The economics and electrical engineering report templates are not saved automatically. The anime culture page saves your input in your browser (it is not uploaded), but it is lost if browser data is cleared. Print or save as PDF before leaving the page.
 
 ## ✨ Contents
 
@@ -28,14 +28,15 @@ All pages are written in Traditional Chinese.
 | Start with a Small Topic: A Guide to AI-Assisted Self-Directed Learning and Learning Portfolios | **Getting-started guide**. Includes an AI prompt generator: fill in your time frame, report length, field of interest, and topic scope, then copy the prompt. | [Link](ai-self-directed-learning-guide.html) |
 | Learning Economics from Everyday Life | **Example plan (economics)**: How should you spend NT$100 on lunch? Explores budget constraints and opportunity cost through daily spending. Related to economics, business administration, marketing, and finance departments. | [Link](plan-economics-lunch-budget.html) |
 | Learning Electrical Engineering through LED Circuits | **Example plan (electrical engineering)**: Why does an LED need a resistor? Explores how different resistor values affect LED current and brightness. Related to electrical engineering, electronics, photonics, and computer science departments. | [Link](plan-electrical-engineering-led-circuit.html) |
+| Japanese School Culture through Anime | **Example plan (anime culture)**: Uses the club activities in *K-ON!* and *Haikyu!!* to compare how anime portrays Japanese school life with the real school culture. Related to Japanese, mass communication, cultural and creative industries, and radio, TV and film departments. | [Link](plan-anime-japanese-school-culture.html) |
 
-Both example plans include a three-month schedule, likely problems, people and resources that can help, follow-up topics, suitable university departments, and a 3-page fill-in report template.
+All three example plans include a three-month schedule, likely problems, people and resources that can help, follow-up topics, suitable university departments, and a 3-page fill-in report template.
 
 ## 🚀 Quick start
 
 1. Download or clone this repo and open the HTML files in a browser. Nothing needs to be installed.
 2. Read the getting-started guide, fill in your own conditions in the prompt generator, and paste the prompt into the AI tool you use.
-3. Use the two example plans to see what an AI-generated plan should contain.
+3. Use the three example plans to see what an AI-generated plan should contain.
 4. After finishing your project, fill in the report template on the page, or print it and write by hand. You can also save it as PDF for your learning portfolio.
 
 External reference links need an internet connection; everything else works offline.
