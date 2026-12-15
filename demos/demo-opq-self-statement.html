@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小安的 OPQ 輔導歷程</title>
+<meta name="claude:search" content="互動式示範頁：一位虛構高中生從高一到高三，分五次和 AI 對話，逐步把課程學習成果、自主學習與多元表現整理成學習歷程自述的 O、P、Q 大綱。可以切換每次對話、一則一則看訊息、查看素材怎麼累積，點選大綱看它來自哪些素材。版面像聊天介面加上時間軸與素材櫃。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F4F4F0,#0f1b2e);--card:light-dark(#FAFAF7,#16263f);--ink:light-dark(#1A4472,#e4ecf5);--txt:light-dark(#22303f,#dbe3ec);--muted:light-dark(#4A5868,#a7b4c3);--line:light-dark(#C5CBD2,#2c3f5b);--accent:light-dark(#8D230F,#ef8a6f);--warm:#E8A317;--pine:light-dark(#3B5323,#9cc27a);--band:#1A4472;--stu:light-dark(#F3EAD3,#3a3220)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,h3{color:var(--ink);line-height:1.15;margin:0}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--warm);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:#F4F4F0;padding:36px 0 30px}
+header h1{color:#fff;font-size:clamp(32px,5vw,48px);font-weight:900}
+header p{margin:10px 0 0;max-width:62ch;color:#D9E1EA}
+header .note{font-size:13px;color:#E8A317;margin-top:12px}
+</style>
+<header>
+<div class="wrap">
+<h1>小安的 OPQ 輔導歷程</h1>
+<p>想讀元智工管系的小安，從高一到高三，分五次和 AI 對話。先讓 AI 訪問他，再一份一份貼上報告、作品和活動紀錄，最後整理出學習歷程自述的 O、P、Q 大綱。</p>
+<p class="note">小安和他的資料都是虛構的示範。</p>
+</div>
+</header>
+
+<style>
+.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:8px;overflow-x:auto;padding-block:12px}
+.tab{flex:none;min-height:44px;padding:6px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-align:left;line-height:1.3}
+.tab small{display:block;font-size:13px;color:var(--muted)}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tab[aria-selected=true] small{color:var(--bg);opacity:.85}
+</style>
+<nav class="tabs" aria-label="五次對話"><div class="wrap" id="tabs" role="tablist"></div></nav>
+
+<style>
+main .wrap{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px;padding-block:24px}
+@media(max-width:860px){main .wrap{grid-template-columns:minmax(0,1fr)}}
+.chat{background:var(--card);border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;min-height:560px}
+.chat-head{padding:16px 20px;border-bottom:1px solid var(--line)}
+.chat-head h2{font-size:22px}
+.chat-head p{margin:4px 0 0;color:var(--muted);font-size:14px}
+.log{flex:1;padding:18px 20px;display:flex;flex-direction:column;gap:12px;overflow-y:auto;max-height:68vh}
+.msg{max-width:88%;padding:10px 14px;border-radius:14px;white-space:pre-line}
+.msg.ai{align-self:flex-start;background:light-dark(#e8eef5,#1f3556);border-top-left-radius:4px}
+.msg.stu{align-self:flex-end;background:var(--stu);border-top-right-radius:4px}
+.who{display:block;font-size:13px;font-weight:700;color:var(--muted);margin-bottom:2px}
+.paste{display:inline-block;font-size:13px;color:var(--pine);font-weight:700;margin-bottom:4px}
+.step{align-self:center;font-size:14px;font-weight:700;color:var(--ink);background:transparent;border:1px dashed var(--line);border-radius:999px;padding:4px 14px;text-align:center}
+.tip{align-self:stretch;border-left:4px solid var(--warm);background:light-dark(#fff7e3,#2b2615);padding:10px 14px;border-radius:6px;font-size:15px}
+.tip b{color:var(--ink)}
+.tag{display:inline-block;margin-top:6px;font-size:13px;font-weight:700;color:#fff;background:var(--accent);border-radius:6px;padding:1px 8px}
+.hide-tips .tip{display:none}
+.msg,.step,.tip{animation:pop .25s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 20px;border-top:1px solid var(--line)}
+.btn{min-height:44px;padding:8px 18px;border-radius:10px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:700}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:disabled{opacity:.4;cursor:default}
+.ctrl label{display:flex;align-items:center;gap:6px;font-size:15px;margin-left:auto;min-height:44px}
+.ctrl input{width:20px;height:20px}
+.count{font-size:14px;color:var(--muted)}
+</style>
+<main>
+<div class="wrap">
+<section class="chat" aria-live="polite">
+<div class="chat-head"><h2 id="s-title"></h2><p id="s-sub"></p></div>
+<div class="log" id="log"></div>
+<div class="ctrl">
+<button class="btn" id="next">下一則</button>
+<button class="btn ghost" id="all">全部顯示</button>
+<span class="count" id="count"></span>
+<label><input type="checkbox" id="tips" checked>顯示說明</label>
+</div>
+</section>
+
+<style>
+.shelf h2{font-size:22px}
+.shelf>p{margin:4px 0 14px;color:var(--muted);font-size:14px}
+.mats{display:grid;gap:8px}
+.mat{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--card);transition:opacity .2s,border-color .2s,box-shadow .2s}
+.mat .when{font-size:13px;color:var(--muted)}
+.mat .name{font-weight:700;color:var(--ink);line-height:1.35}
+.mat .kind{font-size:13px;color:var(--pine)}
+.mat.off{opacity:.38}
+.mat.now{border-color:var(--warm);box-shadow:0 0 0 2px var(--warm)}
+.mat.src{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent);opacity:1}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;font-size:13px;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+</style>
+<aside class="shelf">
+<h2>小安的素材櫃</h2>
+<p>素材隨著學期累積。目前這次對話貼進來的，會用黃框標出。</p>
+<div class="mats" id="mats"></div>
+<div class="legend"><span><i style="background:var(--warm)"></i>這次貼入</span><span><i style="background:var(--line)"></i>還沒出現</span><span><i style="background:var(--accent)"></i>大綱引用的素材</span></div>
+</aside>
+</div>
+</main>
+
+<style>
+.outline{background:var(--band);color:#F4F4F0;padding:40px 0}
+.outline h2{color:#fff;font-size:clamp(26px,3.5vw,36px)}
+.outline .lead{color:#D9E1EA;margin:8px 0 20px;max-width:70ch}
+.opq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.opq{grid-template-columns:minmax(0,1fr)}}
+.opq button{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;text-align:left;background:#F4F4F0;color:#22303f;border:3px solid transparent;border-radius:14px;padding:16px 18px;min-height:44px}
+.opq button[aria-pressed=true]{border-color:#E8A317}
+.opq h3{color:#1A4472;font-size:20px;margin-bottom:6px}
+.opq p{margin:0 0 8px}
+.opq .todo{display:inline-block;font-size:13px;font-weight:700;color:#8D230F;border:1px solid #8D230F;border-radius:6px;padding:0 6px;margin:2px 4px 0 0}
+.opq .src{font-size:13px;color:#4A5868}
+.outline .end{margin-top:20px;font-size:18px;color:#fff}
+.outline .end b{color:#E8A317}
+</style>
+<section class="outline">
+<div class="wrap">
+<h2>最後拿到的是大綱，不是文章</h2>
+<p class="lead">第五次對話結束時，AI 把小安的回答整理成三段大綱，並標出還要補的地方。點一段大綱，可以看到它來自哪些素材，素材櫃也會一起標出。</p>
+<div class="opq" id="opq"></div>
+<p class="end">答得出來的才是你的；<b>答不出來的，就是下一步要補的。</b>自述由小安自己寫。</p>
+</div>
+</section>
+
+<style>
+.points{padding:36px 0 48px}
+.points h2{font-size:clamp(24px,3vw,32px);margin-bottom:16px}
+.plist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.plist{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:520px){.plist{grid-template-columns:minmax(0,1fr)}}
+.plist div{border-top:4px solid var(--ink);padding-top:10px}
+.plist h3{font-size:18px;margin-bottom:4px}
+.plist p{margin:0;font-size:15px}
+footer{font-size:13px;color:var(--muted);padding:0 0 32px}
+</style>
+<section class="points">
+<div class="wrap">
+<h2>這段歷程想說明的四件事</h2>
+<div class="plist">
+<div><h3>從高一就開始</h3><p>前四次對話都不是為了申請，只是每完成一份就貼一份。到了高三，素材早就在了。</p></div>
+<div><h3>三種資料都進得來</h3><p>課程學習成果（書面報告、實作作品）、自主學習、多元表現，都能成為 O、P、Q 的事證。</p></div>
+<div><h3>AI 不能無中生有</h3><p>計數器沒實際用過、冬令營沒有名次、機器學習只上過基礎課，AI 都照實寫，也標出自己不確定的地方。</p></div>
+<div><h3>學生自己掌控</h3><p>素材清單自己存，提示詞規則自己改，主軸自己挑，自述自己寫。</p></div>
+</div>
+</div>
+</section>
+<footer><div class="wrap">示範依據：元智大學工業工程與管理學系 115 學年度審查資料準備指引；課程名稱與上傳規定以學校公告為準。<br>本頁內容由作者與 ChatGPT、Claude 協作完成。© 2026 Cho-Hsun Lu (billy1125)，以 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 授權。</div></footer>
+
+<script>
+{
+const M=[
+{id:"m1",when:"高一上",name:"數學課：全班通勤時間的統計報告",kind:"課程學習成果（B 書面報告）",s:2},
+{id:"m2",when:"高一下",name:"生活科技課：micro:bit 排隊人數計數器",kind:"課程學習成果（C 實作作品）",s:2},
+{id:"m3",when:"高一下",name:"Python 程式設計練習，12 週",kind:"自主學習",s:2},
+{id:"m4",when:"高一寒假",name:"程式設計冬令營",kind:"多元表現",s:3},
+{id:"m5",when:"高二上",name:"資訊科技課：比較三種排序方法的執行時間",kind:"課程學習成果（B 書面報告）",s:3},
+{id:"m6",when:"高二上",name:"社團：負責園遊會攤位排班",kind:"多元表現（G 社團）",s:3},
+{id:"m7",when:"高二上",name:"排程模擬：用 Python 比較三種排班方式",kind:"自主學習",s:3},
+{id:"m8",when:"高二寒假",name:"基本機器學習線上課程",kind:"自主學習",s:4}];
+
+const S=[
+{n:1,tab:"第一次",when:"高一下開學",title:"第一次對話：只做訪問",sub:"還沒有任何資料，先讓 AI 一題一題問。",msgs:[
+["step","貼上 OPQ 教練提示詞，目標科系先填元智工管系"],
+["tip","小安還不確定想讀什麼，聽學長說工管在處理流程問題，就先選了這個系。還不確定也沒關係，之後可以換。"],
+["step","步驟一｜先訪問我"],
+["ai","我們先不看資料。上學期有沒有哪件事，讓你覺得「這可以做得更好」？"],
+["stu","福利社排隊很久。數學課做統計報告時，我也發現有同學通勤要一個多小時。"],
+["ai","這兩件事，哪一件你比較想繼續弄清楚？"],
+["stu","排隊。我想知道到底是哪裡卡住。"],
+["ai","好。今天先聊到這裡，請你把這段對話存下來。之後每完成一份報告或作品，就回來貼給我。"],
+["tip","第一次對話只做訪問，不需要任何資料。高一學生也做得到。"]]},
+{n:2,tab:"第二次",when:"高一下期末",title:"第二次對話：貼上三份資料",sub:"統計報告、計數器、Python 練習紀錄，一份一份貼。",msgs:[
+["step","步驟二｜讀我的資料"],
+["stu","（貼上高一上的數學統計報告）","m1"],
+["ai","我整理一下這份報告：\n做了什麼：調查全班 32 人的通勤時間。\n方法：計算平均數、中位數，畫直方圖。\n困難：報告中沒有寫。\n我問一題：資料收集時有沒有遇到問題？"],
+["stu","有人寫「大概半小時」，我又回去問一次，請他們給準確的分鐘數。"],
+["stu","（貼上生活科技課的 micro:bit 計數器照片與說明）","m2"],
+["ai","這是一個用按鈕計算排隊人數的裝置。說明裡寫第一版會重複計數，你後來怎麼改？"],
+["stu","加了延遲，按一次只算一個人。不過我只在教室測過，沒有真的拿去福利社用。"],
+["ai","好，那我們就照實寫「在教室測試」，不要寫成「已在福利社實際使用」。",null,"照實寫"],
+["stu","（貼上 Python 練習紀錄）","m3"],
+["ai","紀錄有 12 週，第 5 到 7 週中斷。那三週發生了什麼事？"],
+["stu","段考加上迴圈一直寫錯。後來改成每次只寫一題，寫完就記錄。"],
+["tip","三份資料分屬課程學習成果和自主學習。AI 每份只問一個問題，問出資料上沒寫的過程和困難。"]]},
+{n:3,tab:"第三次",when:"高二上期末",title:"第三次對話：AI 擋下誇大",sub:"冬令營、資訊科技報告、園遊會排班、排程模擬。",msgs:[
+["step","步驟二｜讀我的資料（續）"],
+["stu","（貼上冬令營結業心得）\n幫我寫成「在冬令營表現優異」。","m4"],
+["ai","心得裡沒有名次或評價，我不能這樣寫。你在冬令營實際負責什麼？",null,"不能無中生有"],
+["stu","分組做點餐系統，我負責計算等候時間。"],
+["stu","（貼上資訊科技課的排序方法報告）","m5"],
+["ai","你比較了三種排序方法的執行時間，結論是資料量變大時差距會拉開。這份報告和你之後做的事有關係嗎？"],
+["stu","有。後來寫排程模擬時，我就知道方法選錯，程式會跑很久。"],
+["stu","（貼上園遊會排班表與排程模擬的程式說明）","m6 m7"],
+["ai","排班表第一版有兩人時間衝突。排程模擬比較了三種排法，說明裡寫第三種沒有時段缺人。這個結果有實際用上嗎？"],
+["stu","有，園遊會就是用第三種排的。"],
+["ai","我整理一條你目前的線：\n高一：統計報告、計數器，開始關心排隊。\n高一下到寒假：學 Python、參加冬令營。\n高二上：資訊科技報告學到方法的效率，接著用排程模擬解決園遊會排班。\n請把這段存下來。"],
+["tip","這裡示範「AI 不能替你無中生有」：小安想誇大，AI 拒絕；資料沒寫的事，AI 用提問的方式問出來。"]]},
+{n:4,tab:"第四次",when:"高二寒假",title:"第四次對話：換新對話也能接上",sub:"對話太長，小安貼上自己存的素材清單。",msgs:[
+["stu","之前的對話太長了，我開一個新對話。\n（貼上提示詞，再貼上自己存的素材清單）"],
+["ai","收到。我會根據你的素材清單接續，不會補清單上沒有的內容。"],
+["stu","（貼上機器學習線上課程的完課紀錄與作業）","m8"],
+["ai","你完成了基礎單元和兩份作業。有沒有把學到的東西用回排程問題？"],
+["stu","還沒有，只知道可以用過去的資料預測人數。"],
+["ai","那就寫「完成基礎課程，理解可以用歷史資料預測需求」，不要寫成「會用機器學習解決問題」。",null,"照實寫"],
+["tip","對話紀錄不一定一直都在。小安自己存了素材清單，換新對話也能接上。"]]},
+{n:5,tab:"第五次",when:"高三上，申請前",title:"第五次對話：整理 O、P、Q",sub:"看過準備指引，確定申請元智工管系，才做步驟三到六。",msgs:[
+["step","步驟三｜對應科系"],
+["ai","元智工管指引看三種能力，你的資料大致可以這樣對應：\n學習能力：數學統計報告、資訊科技報告、Python 自學紀錄、機器學習線上課程。\n思考表達能力：排程模擬、micro:bit 計數器。\n領導協調與組織能力：園遊會排班。\n提醒兩點：元智工管的課程學習成果指定 B 書面報告，實作作品不在指定項目，計數器可以寫進自述，要不要上傳請照指引和老師的建議；多元表現指定 G、L、N，自主學習可以寫進綜整心得。\n你想用哪 2 到 3 項當自述主軸？"],
+["stu","排程模擬、園遊會排班，再加上資訊科技報告。"],
+["tip","AI 只說明對應關係，挑哪幾項由小安自己決定。"],
+["step","步驟四｜O 反思"],
+["stu","一次一題太慢了，可以一次列三題給我嗎？",null,"學生改規則"],
+["ai","可以。\n1. Python 練習中斷時，你怎麼繼續下去？\n2. 從試算表改成寫程式時，最難的是哪一步？\n3. 從這些經驗，你發現自己怎麼面對問題？"],
+["stu","1. 改成每次寫一題。\n2. 把「每個人可以上的時段」轉成程式看得懂的資料。\n3. 我遇到混亂的事，會先找出規則，再找工具處理。"],
+["tip","提示詞不是死的。小安覺得問法不適合自己，就自己改了規則。"],
+["step","步驟五｜P 就讀動機與 Q 未來計畫"],
+["ai","為什麼是工管系，不是資工系？"],
+["stu","我寫程式是為了解決排班和排隊問題，我在意的是怎麼安排人和時間最好。"],
+["ai","接下來是 Q：上大學後，你想學什麼？"],
+["stu","正式的排程方法，還有用資料預測需求。"],
+["ai","可能相關的課程有作業研究、生產排程、資料分析，都是【需查證】，請到元智工管系網確認。職涯方向呢？",null,"需查證"],
+["stu","營運或資料分析，還不確定。"],
+["step","步驟六｜教授檢查"],
+["ai","（扮演元智工管系教授）有三個地方可以補強：\n1. O：排程模擬要有前後比較的數字，例如原本幾個時段缺人，改了之後剩幾個。\n2. P：資訊科技報告和排程模擬的關聯很好，要寫出「因為學過方法效率，所以知道怎麼選方法」。\n3. Q：機器學習要寫成「接下來想學」，課程名稱要查證。"],
+["ai","我把你的回答整理成三段大綱，放在頁面下方。答得出來的才是你的；答不出來的，就是下一步要補的。"]]}];
+
+const O=[
+{k:"O 反思",t:"從數學統計報告、micro:bit 計數器開始關心排隊；Python 自學中斷後調整方法繼續；排程模擬時學會把人與時段轉成資料。我的習慣是先找規則、再找工具。",todo:["待補：模擬前後的缺人時段數"],src:["m1","m2","m3","m7"]},
+{k:"P 就讀動機",t:"資訊科技報告讓我理解方法效率，排程模擬讓我實際解決園遊會排班。我在意的是安排人和時間，所以選擇工管系。",todo:[],src:["m5","m6","m7"]},
+{k:"Q 未來計畫",t:"想學正式的排程方法，並把機器學習基礎延伸到需求預測。職涯初步方向是營運或資料分析。",todo:["需查證：課程名稱"],src:["m7","m8"]}];
+
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let cur=0,shown=0,pick=-1;
+
+$("tabs").innerHTML=S.map((s,i)=>`<button class="tab" role="tab" id="t${i}" aria-selected="false" data-i="${i}">${s.tab}<small>${s.when}</small></button>`).join("");
+$("opq").innerHTML=O.map((o,i)=>`<button aria-pressed="false" data-o="${i}"><h3>${o.k}</h3><p>${o.t}</p>${o.todo.map(t=>`<span class="todo">${t}</span>`).join("")}<p class="src" id="src${i}">來自 ${o.src.length} 份素材，點一下看是哪些</p></button>`).join("");
+
+function bubble(m){
+  const [type,text,paste,tag]=m;
+  if(type==="step")return `<div class="step">${esc(text)}</div>`;
+  if(type==="tip")return `<div class="tip"><b>說明</b>　${esc(text)}</div>`;
+  const who=type==="ai"?"AI":"小安";
+  const p=paste?`<span class="paste">貼入素材 ${paste.split(" ").length} 份</span><br>`:"";
+  const t=tag?`<br><span class="tag">${esc(tag)}</span>`:"";
+  return `<div class="msg ${type}"><span class="who">${who}</span>${p}${esc(text)}${t}</div>`;
+}
+function renderMats(){
+  const s=S[cur].n, now=new Set(S[cur].msgs.slice(0,shown).filter(m=>m[2]).flatMap(m=>m[2].split(" ")));
+  const src=pick>=0?new Set(O[pick].src):null;
+  $("mats").innerHTML=M.map(m=>{
+    let c="mat";
+    if(src){c+=src.has(m.id)?" src":" off";}
+    else if(m.s>s)c+=" off"; else if(now.has(m.id))c+=" now";
+    return `<div class="${c}"><div class="when">${m.when}</div><div class="name">${m.name}</div><div class="kind">${m.kind}</div></div>`;
+  }).join("");
+}
+function render(){
+  const s=S[cur];
+  $("s-title").textContent=s.title;$("s-sub").textContent=`${s.when}｜${s.sub}`;
+  $("log").innerHTML=s.msgs.slice(0,shown).map(bubble).join("");
+  $("log").scrollTop=$("log").scrollHeight;
+  $("count").textContent=`${shown} / ${s.msgs.length}`;
+  $("next").disabled=shown>=s.msgs.length;
+  $("next").textContent=shown>=s.msgs.length&&cur<S.length-1?"這次對話結束":"下一則";
+  if(shown>=s.msgs.length&&cur<S.length-1){$("next").disabled=false;$("next").textContent="下一次對話";}
+  $("all").disabled=shown>=s.msgs.length;
+  document.querySelectorAll(".tab").forEach((b,i)=>b.setAttribute("aria-selected",i===cur));
+  renderMats();
+}
+function go(i,all){cur=i;shown=all?S[i].msgs.length:1;pick=-1;syncPick();render();try{history.replaceState(null,"","#s"+(i+1))}catch(e){}}
+function syncPick(){document.querySelectorAll("#opq button").forEach((b,i)=>{b.setAttribute("aria-pressed",i===pick);$("src"+i).textContent=i===pick?"來自："+O[i].src.map(id=>M.find(m=>m.id===id).name).join("；"):`來自 ${O[i].src.length} 份素材，點一下看是哪些`;});}
+
+$("tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b)go(+b.dataset.i)});
+$("next").addEventListener("click",()=>{
+  if(shown<S[cur].msgs.length){shown++;pick=-1;syncPick();render();}
+  else if(cur<S.length-1){go(cur+1);document.querySelector(".chat").scrollIntoView({behavior:"smooth",block:"start"});}
+});
+$("all").addEventListener("click",()=>{shown=S[cur].msgs.length;render();});
+$("tips").addEventListener("change",e=>{$("log").classList.toggle("hide-tips",!e.target.checked)});
+$("opq").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  const i=+b.dataset.o;pick=pick===i?-1:i;syncPick();renderMats();
+});
+document.addEventListener("keydown",e=>{if(e.key==="ArrowRight"&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName))$("next").click();});
+const h=/^#s([1-5])$/.exec(location.hash);
+go(h?+h[1]-1:0);
+}
+</script>
+</body>
+</html>
