@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="給高一、高二學生的自主學習入門指南：運用 AI 規劃可完成的小型學習計畫，整理 108 課綱學習歷程。">
+<title>從一個小題目開始｜AI 自主學習與學習歷程指南</title>
+<style>
+:root{--ink:#172d36;--muted:#53656b;--paper:#f7f7f2;--surface:#fff;--teal:#165e58;--soft:#e6f0e9;--line:#d7e2dc;--accent:#e8b46e;--warm:#fff5e6;--shadow:0 12px 36px #1539310b;--radius:20px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Noto Sans TC","Microsoft JhengHei",sans-serif;font-size:17px;line-height:1.8;overflow-wrap:anywhere}a{color:var(--teal);text-underline-offset:4px}button,input,select,textarea{font:inherit}button,a,input,select,textarea{outline-offset:4px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #d68a27}button{cursor:pointer}h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.35;letter-spacing:-.02em}h1{font-size:clamp(2.25rem,5vw,4.2rem);margin-bottom:22px}h2{font-size:clamp(1.55rem,3vw,2.15rem);margin-bottom:12px}h3{font-size:1.12rem;margin-bottom:8px}p{margin-bottom:1em}.wrap{width:min(1100px,calc(100% - 48px));margin:auto}.top{background:#f7f7f2f4;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:65px}.brand{font-size:.92rem;font-weight:750;letter-spacing:.04em;color:var(--ink);text-decoration:none;white-space:nowrap}.nav{display:flex;gap:20px;flex-wrap:wrap}.nav a{font-size:.86rem;color:var(--muted);text-decoration:none}.nav a:hover{color:var(--teal);text-decoration:underline}.hero{padding:70px 0 64px;background:radial-gradient(ellipse at 84% 8%,#dfece2 0,transparent 45%),var(--paper);border-bottom:1px solid var(--line)}.hero-grid{display:grid;grid-template-columns:1.13fr .87fr;gap:46px;align-items:center}.eyebrow,.kicker{font-size:.78rem;font-weight:750;letter-spacing:.12em;color:var(--teal);margin-bottom:14px}.hero h1 span{display:block;color:var(--teal)}.lead{font-size:1.14rem;color:var(--muted);max-width:40em}.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:28px}.btn{border:1px solid var(--teal);border-radius:10px;background:var(--teal);color:white;padding:10px 18px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;font-size:.91rem;min-height:44px}.btn:hover{background:#104c47}.btn.secondary{background:white;color:var(--teal);border-color:var(--line)}.btn.secondary:hover{background:var(--soft)}.hero-visual{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:24px;box-shadow:var(--shadow)}.hero-visual svg{display:block;width:100%;height:auto}.hero-visual p{font-size:.85rem;color:var(--muted);margin:12px 0 0;text-align:center}.meta{color:var(--muted);font-size:.84rem;margin-top:20px}.section{padding:64px 0;border-bottom:1px solid var(--line)}.intro{color:var(--muted);max-width:760px;margin-bottom:25px}.grid2,.grid3{display:grid;gap:16px}.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:23px;box-shadow:var(--shadow)}.card p:last-child{margin-bottom:0}.num{display:inline-block;font-weight:750;font-size:.82rem;color:var(--teal);margin-bottom:12px;letter-spacing:.08em}.card p,.step p{font-size:.98rem;color:var(--muted)}.quote{margin:24px 0 0;background:var(--soft);border-left:4px solid var(--teal);padding:20px 24px;border-radius:0 14px 14px 0}.quote strong{color:var(--teal)}.quote p{margin:0}.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}.step{position:relative;border-top:3px solid var(--teal);padding:18px 16px;background:white;border-radius:0 0 14px 14px;border-bottom:1px solid var(--line)}.step small{display:block;font-weight:750;color:var(--teal);font-size:.78rem;letter-spacing:.05em;margin-bottom:7px}.step p{margin:0}.prompt-layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:22px;align-items:start}.controls{padding:24px;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius)}label{display:block;font-size:.95rem;font-weight:700;margin:0 0 6px}.field{margin-bottom:17px}input,select{display:block;width:100%;padding:10px 12px;border:1px solid #bdccc4;border-radius:9px;background:white;color:var(--ink);min-height:45px}.hint{font-size:.8rem;color:var(--muted);margin-top:5px;display:block}.prompt-panel{background:#18383b;color:#edf8f3;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}.prompt-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 19px;border-bottom:1px solid #ffffff25}.prompt-head h3{margin:0;font-size:1rem;letter-spacing:0}.prompt-panel .btn{background:#f0e6cd;color:#243b38;border-color:#f0e6cd}.prompt-panel .btn:hover{background:#fff5db}.prompt-panel textarea{width:100%;display:block;border:0;background:transparent;resize:vertical;padding:20px;color:inherit;font-size:.95rem;line-height:1.8;min-height:640px;height:720px;tab-size:2;border-radius:0}.status{font-size:.8rem;padding:0 19px 14px;color:#d4e7dc;min-height:1.3em;margin:0}.micro{font-size:.82rem;color:var(--muted)}.map{display:grid;gap:10px;margin-top:24px}.map-row{display:grid;grid-template-columns:40px minmax(150px,.65fr) 1.35fr;align-items:start;gap:12px;padding:14px 16px;background:white;border:1px solid var(--line);border-radius:12px}.map-row .index{font-weight:800;color:var(--teal);font-variant-numeric:tabular-nums}.map-row strong{font-size:.98rem}.map-row span:last-child{color:var(--muted);font-size:.94rem}.example{display:flex;flex-direction:column;padding:0;overflow:hidden}.example-head{padding:22px 23px 18px;border-bottom:1px solid var(--line);background:var(--soft)}.example-head.alt{background:var(--warm)}.example-head .num{margin-bottom:6px}.example-head h3{font-size:1.3rem;margin:0}.example-body{padding:22px;flex:1;display:flex;flex-direction:column}.example-body pre{margin:0 0 18px;font:inherit;font-size:.94rem;line-height:1.85;white-space:pre-wrap;overflow-wrap:anywhere;flex:1}.example-body .btn{align-self:start}.example-body .status{padding:8px 0 0;color:var(--teal)}.three{position:relative;border-top:4px solid var(--teal);padding-top:20px}.three .big{display:block;font-size:2rem;color:var(--teal);font-weight:800;line-height:1;margin-bottom:14px;font-variant-numeric:tabular-nums}.three h3{font-size:1.15rem}.note{border:1px solid #ead5b5;background:var(--warm);border-radius:14px;padding:16px 20px;margin-top:22px;font-size:.93rem}.note p{margin:0}.footer{padding:30px 0 40px;color:var(--muted);font-size:.85rem}.footer p{margin-bottom:8px}.footer a{overflow-wrap:anywhere}noscript p{color:#fff;padding:0 20px}.print-prompt{display:none}@media(max-width:800px){.hero-grid,.prompt-layout{grid-template-columns:1fr}.hero{padding:42px 0}.hero-grid{gap:24px}.hero-visual{max-width:510px}.section{padding:44px 0}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.top .wrap{align-items:flex-start;flex-direction:column;gap:4px;padding:10px 0}.nav{gap:14px}.nav a{font-size:.8rem}.grid3{grid-template-columns:1fr}.prompt-panel textarea{height:760px}}@media(max-width:520px){body{font-size:16px}.wrap{width:calc(100% - 32px)}.grid2,.steps{grid-template-columns:1fr}.map-row{grid-template-columns:30px 1fr;gap:4px 9px}.map-row span:last-child{grid-column:2}.card,.controls{padding:18px}.example{padding:0}.hero-visual{padding:14px}.prompt-head{padding:14px}.prompt-panel textarea{padding:16px}.nav{gap:10px}.section{padding:36px 0}.hero h1{font-size:2.5rem}.lead{font-size:1rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@media print{body{background:white;font-size:11pt;color:#222}.wrap{width:100%}.top,.actions,.btn,.controls,.status,noscript{display:none!important}.hero,.section{padding:16px 0;background:white}.hero-grid,.prompt-layout{display:block}.hero-visual{max-width:300px;margin:12px auto;box-shadow:none}.card,.step,.map-row,.example{box-shadow:none;break-inside:avoid}.prompt-panel{background:white;color:#222;box-shadow:none;border:1px solid #ccc}.prompt-head{border-bottom:1px solid #ccc}.prompt-panel textarea{display:none}.print-prompt{display:block;white-space:pre-wrap;font:inherit;padding:12px;margin:0}.prompt-panel{break-inside:auto}.grid2,.grid3,.steps{gap:8px}.section h2{break-after:avoid}.footer{padding:12px 0}.example-head,.quote,.note{background:#f1f1f1}.example-body pre{font-size:10pt}a{color:#222}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="#top">自主學習指南</a><nav class="nav" aria-label="章節導覽"><a href="#why">學習歷程</a><a href="#process">開始方法</a><a href="#prompt">AI 提示詞</a><a href="#examples">範例</a><a href="#finish">成果檢查</a></nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-grid"><div><p class="eyebrow">108 課綱 · 給高一、高二學生的入門指南</p><h1>學習歷程，<span>從一個小題目開始。</span></h1><p class="lead">即使之前的學習歷程做得不理想，或還不知道要從哪裡開始，也可以先選擇一個自己願意完成的自主學習計畫，再請人工智慧（AI）協助規劃步驟。</p><p>不必先有一個厲害的題目，也不必做研究所等級的研究。重要的是知道自己為什麼做、做了什麼，以及從中學到什麼。</p><div class="actions"><a class="btn" href="#prompt">建立我的 AI 提示詞</a><a class="btn secondary" href="#examples">查看兩個範例</a></div><p class="meta">原文：@chohsunlu｜2026 年 2 月 2 日</p></div>
+<div class="hero-visual"><svg viewBox="0 0 420 338" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="vis-title vis-desc"><title id="vis-title">自主學習的三個核心問題</title><desc id="vis-desc">從選題動機、實際行動，到學習收穫，形成完整的學習歷程。</desc><rect x="13" y="12" width="394" height="314" rx="22" fill="#f0f5ee"/><path d="M83 77V260" stroke="#9bbeb0" stroke-width="3" stroke-dasharray="5 8" stroke-linecap="round"/><g font-family="system-ui, sans-serif"><g transform="translate(38 35)"><rect x="0" y="0" width="344" height="79" rx="15" fill="#fff"/><circle cx="45" cy="39.5" r="25" fill="#dcece2"/><path d="M34 39l8 8 15-17" fill="none" stroke="#165e58" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><text x="88" y="32" font-size="13" fill="#53656b">01 / 動機</text><text x="88" y="56" font-size="20" font-weight="700" fill="#172d36">為什麼選這個主題？</text></g><g transform="translate(38 129)"><rect x="0" y="0" width="344" height="79" rx="15" fill="#fff"/><circle cx="45" cy="39.5" r="25" fill="#dcece2"/><rect x="34" y="29" width="21" height="22" rx="3" fill="none" stroke="#165e58" stroke-width="2.5"/><path d="M39 35h11M39 40h11M39 45h7" stroke="#165e58" stroke-width="2" stroke-linecap="round"/><text x="88" y="32" font-size="13" fill="#53656b">02 / 行動</text><text x="88" y="56" font-size="20" font-weight="700" fill="#172d36">我實際做了什麼？</text></g><g transform="translate(38 223)"><rect x="0" y="0" width="344" height="79" rx="15" fill="#fff"/><circle cx="45" cy="39.5" r="25" fill="#f7e5c6"/><path d="M35 39l7 8 13-16M45 24v-4M30 28l-3-3M60 28l3-3" fill="none" stroke="#89581e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="88" y="32" font-size="13" fill="#53656b">03 / 收穫</text><text x="88" y="56" font-size="20" font-weight="700" fill="#172d36">我從中學到了什麼？</text></g></g></svg><p>三個問題，就是整理學習歷程的核心。</p></div></div></section>
+<section class="section" id="why"><div class="wrap"><p class="kicker">01 / 先理解學習歷程</p><h2>為什麼會不知道怎麼開始？</h2><p class="intro">原貼文指出，高中生對學習歷程的焦慮，常來自以下四個問題。</p><div class="grid2"><article class="card"><span class="num">01</span><h3>不知道怎麼選題</h3><p>有興趣的領域，卻不知道怎麼變成一個可以完成的學習計畫。</p></article><article class="card"><span class="num">02</span><h3>擔心題目不夠厲害</h3><p>怕自己的題目不如別人，因而不知道是否值得做。</p></article><article class="card"><span class="num">03</span><h3>不知道老師或大學在看什麼</h3><p>只知道要交成果，卻不清楚做這份學習歷程的目的。</p></article><article class="card"><span class="num">04</span><h3>網路範例看起來很難</h3><p>看到完成度很高的範例，但不知道自己能否一步一步做到。</p></article></div><div class="quote"><p><strong>原作者的觀點：</strong>從老師的角度，想看到的不是學生有多博學，或是否能做出研究所水準的論文，而是學生的「自主動機」與「系統化解決問題的潛力」。與其在期限前拼湊一份連自己都不知道為什麼要做的 PDF，不如從一個自己願意完成的小計畫開始。</p></div></div></section>
+<section class="section" id="process"><div class="wrap"><p class="kicker">02 / 開始方法</p><h2>先規劃，再一步一步完成</h2><p class="intro">以下是依原文整理的操作順序。先把時間、難度與興趣說清楚，請 AI 協助規劃，再依自己的情況實際執行。</p><div class="steps" aria-label="自主學習流程"><article class="step"><small>STEP 01</small><h3>設定條件</h3><p>決定學習時間、興趣領域、題目範圍及報告頁數。</p></article><article class="step"><small>STEP 02</small><h3>取得計畫</h3><p>請 AI 提供題目、分階段任務、目的、困難與可參考資源。</p></article><article class="step"><small>STEP 03</small><h3>實際執行</h3><p>按照計畫完成各階段項目，保留實際做過的過程。</p></article><article class="step"><small>STEP 04</small><h3>整理成果</h3><p>依報告大綱呈現動機、行動與收穫，思考延伸題目。</p></article></div><div class="note"><p><strong>大題小作：</strong>原文建議把有興趣的廣泛主題縮小成高中生做得到的題目。另一種選擇是「小題大作」，從範圍較小的問題深入學習。兩者都不需要追求看起來很大的成果。</p></div></div></section>
+<section class="section" id="prompt"><div class="wrap"><p class="kicker">03 / 可直接使用的 AI 提示詞</p><h2>把你的條件填進提示詞</h2><p class="intro">左側填寫四個欄位，右側會依原貼文的五項架構更新。也可直接編輯右側文字，再複製貼到你使用的 AI 工具。未填寫的欄位保留原始提示文字。</p><div class="prompt-layout"><div class="controls"><div class="field"><label for="duration">學習時間</label><input id="duration" placeholder="例如：三個月、6 週、一學期"><span class="hint">填入你實際可以安排的時間。</span></div><div class="field"><label for="pages">報告頁數</label><input id="pages" placeholder="例如：2–3 頁、4–6 頁"><span class="hint">依計畫規模或學校要求填寫。</span></div><div class="field"><label for="topic">有興趣的領域</label><input id="topic" placeholder="例如：企業管理、動漫文化"><span class="hint">先填興趣方向，不必先想好題目。</span></div><div class="field"><label for="scope">題目方向</label><select id="scope"><option value="">尚未選擇</option><option value="大題小作">大題小作</option><option value="小題大作">小題大作</option></select></div><button class="btn secondary" type="button" id="reset">還原原始提示詞</button><p class="micro" style="margin:14px 0 0">這個網頁只在你的瀏覽器內組合文字，不會將你輸入的資料送出。</p></div><div class="prompt-panel"><div class="prompt-head"><h3><label for="promptText" style="margin:0;font-size:inherit">完整提示詞（可編輯）</label></h3><button class="btn" type="button" data-copy="promptText">複製提示詞</button></div><textarea id="promptText" spellcheck="false">請幫我設計一個「高中生可以完成」的自主學習計畫，目的應用於 108 課綱的學習歷程檔案。條件如下：
+
+學習時間：我希望【填入時間，例如 6 週／一學期】內完成
+難度要求：不需要太困難，但要有學習深度，並有可查詢的公開資源
+請協助我完成以下內容：
+
+一、學習計畫設計
+這段時間我應該完成哪些具體項目？（請分週或分階段）
+每個項目的目的為何？
+
+二、學習意義與困難分析
+為什麼高中生適合做這個主題？
+可能會遇到哪些困難？
+有哪些人或資源（老師、書籍、網站、訪談）可以幫助我？
+
+三、學習歷程成果呈現
+請設計一個約【填入頁數，例如 4–6 頁】的報告大綱
+每一頁可以寫哪些內容？
+
+四、主題設定
+我有興趣的領域是：【填入主題方向】
+請幫我命名一個「適合高中生」的題目
+我希望這個題目是：【大題小作／小題大作】
+
+五、延伸建議
+如果完成這個主題，還可以延伸做哪 2–3 個相關題目？
+這類主題對哪些大學科系的申請特別有幫助？</textarea><pre id="printPrompt" class="print-prompt"></pre><p class="status" aria-live="polite" id="status-promptText"></p><noscript><p>未啟用 JavaScript 時，可手動編輯、選取並複製提示詞。</p></noscript></div></div><p class="micro" style="margin-top:12px">提示：如果先手動修改右側提示詞，再改動左側欄位，右側會依範本重新產生，覆蓋手動修改。</p><div class="map" aria-label="提示詞架構"><div class="map-row"><span class="index">01</span><strong>學習計畫設計</strong><span>分週或分階段列出具體任務，並交代每項任務的目的。</span></div><div class="map-row"><span class="index">02</span><strong>學習意義與困難分析</strong><span>了解為什麼值得做、可能的困難，以及可以求助的人和資源。</span></div><div class="map-row"><span class="index">03</span><strong>學習歷程成果呈現</strong><span>規劃報告大綱，說明每一頁要呈現什麼內容。</span></div><div class="map-row"><span class="index">04</span><strong>主題設定</strong><span>依興趣及題目方向，請 AI 提出適合高中生的題目。</span></div><div class="map-row"><span class="index">05</span><strong>延伸建議</strong><span>探索 2–3 個相關題目及可能連結的大學科系。</span></div></div></div></section>
+<section class="section" id="examples"><div class="wrap"><p class="kicker">04 / 原文範例</p><h2>不同興趣，都可以從同一個方法開始</h2><p class="intro">原貼文的兩個範例均設定三個月、難度適中、可取得參考資源，並規劃 2–3 頁的成果報告。以下是貼文中的範例提示詞，而不是已經完成的學習計畫。</p><div class="grid2"><article class="card example"><div class="example-head"><span class="num">EXAMPLE 01</span><h3>企業管理</h3></div><div class="example-body"><pre id="example-business">請幫我設計一個高中生可以完成的自主學習計畫，我想應用於 108 課綱的學習歷程之用。
+
+我希望可以在三個月內完成，不會太難，有適當的資源可以參考。
+
+請設計這段時間我應該完成哪些項目？
+
+請建議我為什麼應該完成它？可能遇到的問題有哪些？有哪些人或資源可以幫助我？
+
+最後請設計一個大概二至三頁的報告大綱，讓我在完成的時候可填寫。
+
+我希望的主題是與企業管理有關，但是請給我一個適當的題目，我希望可以大題小作。</pre><button class="btn secondary" type="button" data-copy="example-business">複製企業管理範例</button><p class="status" id="status-example-business" aria-live="polite"></p></div></article><article class="card example"><div class="example-head alt"><span class="num">EXAMPLE 02</span><h3>動漫文化</h3></div><div class="example-body"><pre id="example-anime">請幫我設計一個高中生可以完成的自主學習計畫，我想應用於 108 課綱的學習歷程之用。
+
+我希望可以在三個月內完成，不會太難，有適當的資源可以參考。
+
+請設計這段時間我應該完成哪些項目？
+
+請建議我為什麼應該完成它？可能遇到的問題有哪些？有哪些人或資源可以幫助我？
+
+最後請設計一個大概二至三頁的報告大綱，讓我在完成的時候可填寫。
+
+我希望的主題是與動漫文化有關，但是請給我一個適當的題目，我希望可以大題小作。
+
+並且也請你建議如果這個題目完成後，還可以執行什麼題目，請再給我兩三個就好。
+
+也請你可以提供給我像這樣的題目，日後對於哪些大學科系的申請有幫助。</pre><button class="btn secondary" type="button" data-copy="example-anime">複製動漫文化範例</button><p class="status" id="status-example-anime" aria-live="polite"></p></div></article></div></div></section>
+<section class="section" id="finish"><div class="wrap"><p class="kicker">05 / 回到學習的目的</p><h2>最後，確認自己能回答這三件事</h2><p class="intro">學習歷程不是要做高深研究。原作者認為，只要這三件事說清楚，題目就不需要很大，也不需要很炫。</p><div class="grid3"><article class="card three"><span class="big">01</span><h3>我為什麼選這個主題？</h3><p>說明自己的興趣，以及想透過這個計畫了解什麼。</p></article><article class="card three"><span class="big">02</span><h3>我實際做了什麼？</h3><p>說明自己完成的項目、採取的步驟，以及如何處理過程中的問題。</p></article><article class="card three"><span class="big">03</span><h3>我從中學到了什麼？</h3><p>整理完成計畫後的收穫，以及對原本問題有了哪些新的理解。</p></article></div><div class="note"><p><strong>使用提醒（網頁補充）：</strong>AI 提供的是規劃建議，不是已完成的學習成果。請自行確認資源、實際執行，並以自己的經驗撰寫報告；科系適配建議不代表錄取保證。</p></div></div></section>
+</main><footer class="footer"><div class="wrap"><p><strong>內容來源：</strong>Threads @chohsunlu，2026 年 2 月 2 日，學習歷程貼文及範例回覆。</p><p><a href="https://www.threads.com/@chohsunlu/post/DUQaL7Fkj9-" target="_blank" rel="noopener noreferrer">開啟原始 Threads 貼文</a></p><p>依提供的四張截圖整合重複內容，保留原始提示詞架構與兩個範例，並統一部分標點及排版。流程與說明文字為整理後的教學呈現；原網址內容未能直接取得。圖示、樣式與互動功能均內嵌於本網頁，可離線使用。</p><p>本頁內容由作者與 ChatGPT、Claude 協作完成。© 2026 Cho-Hsun Lu (billy1125)，以 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a> 授權。</p></div></footer>
+<script>
+(function(){
+  'use strict';
+  const fields=['duration','pages','topic','scope'];
+  const prompt=document.getElementById('promptText');
+  const template=prompt.value;
+  const printPrompt=document.getElementById('printPrompt');
+  const syncPrint=()=>{printPrompt.textContent=prompt.value;};
+  function generate(){
+    const vals=fields.map(id=>document.getElementById(id).value.trim());
+    const marks=['【填入時間，例如 6 週／一學期】','【填入頁數，例如 4–6 頁】','【填入主題方向】','【大題小作／小題大作】'];
+    let s=template;
+    marks.forEach((m,i)=>{if(vals[i])s=s.replace(m,()=>vals[i]);});
+    prompt.value=s;
+    syncPrint();
+    document.getElementById('status-promptText').textContent='';
+  }
+  fields.forEach(id=>{document.getElementById(id).addEventListener('input',generate);});
+  prompt.addEventListener('input',syncPrint);
+  document.getElementById('reset').addEventListener('click',()=>{fields.forEach(id=>{document.getElementById(id).value='';});generate();});
+  syncPrint();
+  function fallbackCopy(value){
+    const t=document.createElement('textarea');t.value=value;t.setAttribute('readonly','');t.style.position='fixed';t.style.left='-9999px';document.body.appendChild(t);t.select();let success=false;try{success=document.execCommand('copy');}catch(e){}t.remove();return success;
+  }
+  document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
+    const id=b.dataset.copy;const src=document.getElementById(id);const status=document.getElementById('status-'+id);const val=src.tagName==='TEXTAREA'?src.value:src.textContent;
+    let copied=false;
+    try{if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(val);copied=true;}}catch(e){}
+    if(!copied)copied=fallbackCopy(val);
+    if(copied){status.textContent='已複製，可以貼到 AI 工具。';}
+    else{if(src.tagName==='TEXTAREA'){src.focus();src.select();}else{const range=document.createRange();range.selectNodeContents(src);const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);}status.textContent='瀏覽器未允許自動複製，已選取文字，請手動複製。';}
+  }));
+})();
+</script>
+</body>
+</html>

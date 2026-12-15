@@ -1,0 +1,27 @@
+# GitHub repository metadata.
+# Auto-applied if the "Settings" GitHub App (https://github.com/apps/settings) is
+# installed on this repo; otherwise this file is just a durable record of the
+# intended About description and topics — set them manually under the repo's
+# "About" gear on the GitHub homepage.
+repository:
+  description: >-
+    A guide to university application portfolios for Taiwanese high school
+    students — 高中備審資料指南：從三個月可完成的自主學習計畫累積學習歷程成果，
+    附經濟學、電機工程範例、可填寫報告模板與適合申請的大學科系（108 課綱、大學申請入學）。
+  homepage: ""
+  topics:
+    - application-portfolio
+    - self-directed-learning
+    - learning-portfolio
+    - high-school
+    - university-admission
+    - college-admission
+    - taiwan
+    - 108-curriculum
+    - generative-ai
+    - ai-prompts
+    - prompt-engineering
+    - education
+    - teaching-materials
+    - study-plan
+    - traditional-chinese

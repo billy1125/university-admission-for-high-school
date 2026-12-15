@@ -1,0 +1,53 @@
+# A Guide to University Application Portfolios for Taiwanese High School Students
+
+[繁體中文](README.md) | **English**
+
+> A guide for Taiwanese high school students preparing **university application portfolios**: start with a small, finishable **self-directed learning project**, turn it into outcomes for the **108 Curriculum learning portfolio**, and connect them to suitable **university departments**. Single HTML files, no installation, works offline.
+
+![108 Curriculum](https://img.shields.io/badge/108%20Curriculum-Learning%20Portfolio-1857B6)
+![Generative AI](https://img.shields.io/badge/Generative%20AI-Prompt-8A2BE2)
+![HTML](https://img.shields.io/badge/HTML-offline%20ready-2E9E4F)
+![Language](https://img.shields.io/badge/Content-Traditional%20Chinese-2E9E4F)
+![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey)
+
+This project is for Taiwanese high school students in grades 10–11. It shows how to use an AI prompt to narrow a broad interest into a small project that can be finished in about three months, and how to get a schedule, sources of help, follow-up topics, related university departments, and a fill-in report template.
+
+All pages are written in Traditional Chinese.
+
+## ⚠️ Notes
+
+- **AI collaboration**: The guide, example plans, and web pages were created by the author in collaboration with ChatGPT and Claude.
+- **Nature of the content**: The example plans are teaching examples generated from AI prompts and then edited. They are not official admission or course-selection advice. Each school has its own rules for certifying and uploading self-directed learning work; follow your own school's rules.
+- **AI is only an aid**: AI can explain concepts, plan a schedule, and check a report's structure. Students should verify formulas and data themselves, and produce their own experiment data and reflections.
+- **No data sent, nothing saved**: The prompt generator builds text only inside your browser and sends nothing. Text typed into the report templates is not saved automatically; print or save as PDF before leaving the page.
+
+## ✨ Contents
+
+| Title | Description | Link |
+| --- | --- | --- |
+| Start with a Small Topic: A Guide to AI-Assisted Self-Directed Learning and Learning Portfolios | **Getting-started guide**. Includes an AI prompt generator: fill in your time frame, report length, field of interest, and topic scope, then copy the prompt. | [Link](ai-self-directed-learning-guide.html) |
+| Learning Economics from Everyday Life | **Example plan (economics)**: How should you spend NT$100 on lunch? Explores budget constraints and opportunity cost through daily spending. Related to economics, business administration, marketing, and finance departments. | [Link](plan-economics-lunch-budget.html) |
+| Learning Electrical Engineering through LED Circuits | **Example plan (electrical engineering)**: Why does an LED need a resistor? Explores how different resistor values affect LED current and brightness. Related to electrical engineering, electronics, photonics, and computer science departments. | [Link](plan-electrical-engineering-led-circuit.html) |
+
+Both example plans include a three-month schedule, likely problems, people and resources that can help, follow-up topics, suitable university departments, and a 3-page fill-in report template.
+
+## 🚀 Quick start
+
+1. Download or clone this repo and open the HTML files in a browser. Nothing needs to be installed.
+2. Read the getting-started guide, fill in your own conditions in the prompt generator, and paste the prompt into the AI tool you use.
+3. Use the two example plans to see what an AI-generated plan should contain.
+4. After finishing your project, fill in the report template on the page, or print it and write by hand. You can also save it as PDF for your learning portfolio.
+
+External reference links need an internet connection; everything else works offline.
+
+## 📚 Credits
+
+The prompt structure in the getting-started guide is based on a Threads post by @chohsunlu, published on February 2, 2026: <https://www.threads.com/@chohsunlu/post/DUQaL7Fkj9->
+
+## 📄 License
+
+© 2026 Cho-Hsun Lu (billy1125). Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International). See [`LICENSE`](LICENSE) for the full text. You may share and adapt the content, but you must give credit, may not use it for commercial purposes, and must release adaptations under the same license.
+
+## 🔍 Keywords
+
+university application portfolio, self-directed learning, learning portfolio, 108 Curriculum, university admission, Taiwan high school, AI prompt, generative AI
