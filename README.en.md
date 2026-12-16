@@ -30,6 +30,7 @@ All pages are written in Traditional Chinese.
 | Title | Description | Link |
 | --- | --- | --- |
 | Start with a Small Topic: A Guide to AI-Assisted Self-Directed Learning and Learning Portfolios | Includes an AI prompt generator: fill in your time frame, report length, field of interest, and topic scope, then copy the prompt. | [Link](guide/ai-self-directed-learning-guide.html) |
+| Using AI Effectively and Responsibly to Prepare Self-Directed Learning and Learning Portfolios | Based on a talk at Chengde High School on December 16, 2026. Compares the review-material guidelines of Yuan Ze University, National Tsing Hua University, and National Cheng Kung University, and explains how to use AI to plan self-directed learning, organize the O, P, and Q parts of the personal statement, where the limits of AI use are, and what to check before uploading files. | [Link](guide/responsible-ai-portfolio-guide.html) |
 
 ### Example plans
 
